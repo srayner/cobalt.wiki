@@ -15,3 +15,5 @@ Users have the following properties;
 * Extension Number
 * Fax Number
 * Mobile Number
+
+User data can be synchronized from active directory. Users can also be cobalt system users, in which case the also have a password and domain. When logging in to Cobalt, users can authenticate against either an LDAP server, or locally against the cobalt database. Cobalt users can also have roles assigned to them, such as the technician or admin roles. All users have the built-in default role of users. Any user browsing the cobalt system that is not logged in assumes the role of guest. 
