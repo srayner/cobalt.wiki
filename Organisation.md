@@ -5,4 +5,13 @@ Companies have a name, address, telephone number and fax number. If an address i
 
 Offices also have a name, address, telephone number and fax number. Departments do not have an address, but instead have a description, as well as name, telephone number and fax number.
 
-Users 
+Users have the following properties;
+* Username
+* Display Name
+* Job Title
+* Description
+* Email Address
+* Telephone Number
+* Extension Number
+* Fax Number
+* Mobile Number
